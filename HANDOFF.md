@@ -185,7 +185,7 @@ En orden (propuesta, a confirmar con el grupo):
 8. ~~Dibujar el grafo causal.~~ **Hecho** (celda GRAFO).
 9. ~~Elegir los 1000 médicos y pasar de puntos de share a recetas por año, con intervalo.~~ **Hecho** (bloque 8).
 10. ~~Escribir los supuestos, las conclusiones y el texto del notebook.~~ **Hecho.**
-11. Revisar que el notebook corra de principio a fin (**corre sin errores**, 18/12), completar el nombre del grupo y entregar.
+11. Revisar que el notebook corra de principio a fin (**corre sin errores**), completar el nombre del grupo y entregar.
 
 Entorno: hay un `.venv` en la carpeta del TP con `numpy`, `pandas` y `matplotlib`.
 
@@ -204,14 +204,13 @@ Entorno: hay un `.venv` en la carpeta del TP con `numpy`, `pandas` y `matplotlib
 - se creó este documento a partir de la guía, el LEEME y los notebooks 21 a 26. No se hizo análisis ni se modificaron notebooks ni datos.
 - se repasó la consigna (guía + notebooks 21 a 26) para explicarla. Se marcó como resuelto el pendiente 1 (lectura de `recetas.csv.gz`). No se hizo análisis.
 - se actualizó este documento con lo hecho en `entrega.ipynb` (bloques 1 a 6): decisiones provisorias, primeros resultados y pruebas. Se volvió a ejecutar el código y dio los mismos números. No se modificaron notebooks ni datos.
-- 18/12: se resolvió la duda 1 (promocionadas como número principal, total de A como control). Se calcularon el total de A y las visitas falsas de no promocionadas y total de A, fuera del notebook. No se modificó el notebook.
-- 18/12: se resolvió la duda 7 (rango de +5,29 a +7,85, con número central). Se calcularon la triple diferencia y las no promocionadas marca por marca, fuera del notebook.
-- 18/12: se resolvió la duda 2 (cuentas en el archivo, mercado sólo al final).
-- 18/12: se resolvió la duda 6 (meses 21 a 32, menos 7 % por regresión a la media). Se midió la regresión a la media en tres ventanas, fuera del notebook.
-- 18/12: se resolvió la duda 3 (las historias mixtas quedan fuera). Se probó el 001 como prueba, pero no se va a usar.
-- 18/12: se resolvió la duda 4 (un solo efecto, supuesto revisado en parte con el efecto por categoría).
-- 18/12: se resolvió la duda 5 (sólo médicos con recetas en los dos períodos). Cambian los números: el rango del efecto queda en +4,44 a +6,24. Todas las dudas quedaron resueltas. Las cuentas siguen fuera del notebook.
-- 18/12: se pasaron al notebook todas las decisiones de las dudas 1 a 7 (bloques 3, 5 y 6 modificados; bloques 7, 8 y 9 nuevos). Corre de principio a fin y da los mismos números que las cuentas aparte.
-- 18/12: se decidió la lista (ranking puro, con los 187 que tuvieron visita antes). Se agregaron al notebook la tabla de la lista (bloque 8) y la prueba de dejar de visitar (bloque 10). `comparables` acepta ahora otro tratado y otro control. Los números del efecto no cambiaron.
-- 18/12: se dibujó el grafo causal (celda nueva después del bloque 1, con función propia en el estilo de `dibujo.py`, sin modificar los archivos de la cátedra). Se anotó en los supuestos el riesgo de los médicos que crecieron mucho y de los 187 que ya tuvieron visita.
-- 18/12: se escribió el texto del notebook (22 celdas de texto). Corre de principio a fin sin errores. Falta el nombre del grupo.
+- se resolvió la duda 1 (promocionadas como número principal, total de A como control). Se calcularon el total de A y las visitas falsas de no promocionadas y total de A, fuera del notebook. No se modificó el notebook.
+- se resolvió la duda 7 (rango de +5,29 a +7,85, con número central). Se calcularon la triple diferencia y las no promocionadas marca por marca, fuera del notebook.
+- se resolvió la duda 2 (cuentas en el archivo, mercado sólo al final).
+- se resolvió la duda 6 (meses 21 a 32, menos 7 % por regresión a la media). Se midió la regresión a la media en tres ventanas, fuera del notebook.
+- se resolvió la duda 3 (las historias mixtas quedan fuera). Se probó el 001 como prueba, pero no se va a usar.
+- se resolvió la duda 4 (un solo efecto, supuesto revisado en parte con el efecto por categoría).
+- se resolvió la duda 5 (sólo médicos con recetas en los dos períodos). Cambian los números: el rango del efecto queda en +4,44 a +6,24. Todas las dudas quedaron resueltas. Las cuentas siguen fuera del notebook.
+- se pasaron al notebook todas las decisiones de las dudas 1 a 7 (bloques 3, 5 y 6 modificados; bloques 7, 8 y 9 nuevos). Corre de principio a fin y da los mismos números que las cuentas aparte.
+- se decidió la lista (ranking puro, con los 187 que tuvieron visita antes). Se agregaron al notebook la tabla de la lista (bloque 8) y la prueba de dejar de visitar (bloque 10). `comparables` acepta ahora otro tratado y otro control. Los números del efecto no cambiaron.
+- se dibujó el grafo causal (celda nueva después del bloque 1, con función propia en el estilo de `dibujo.py`, sin modificar los archivos de la cátedra). Se anotó en los supuestos el riesgo de los médicos que crecieron mucho y de los 187 que ya tuvieron visita.
