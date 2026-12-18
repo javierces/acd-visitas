@@ -9,3 +9,6 @@ venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# Notas personales (no se suben)
+extra/
